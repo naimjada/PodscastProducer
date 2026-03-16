@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Podscast Producer Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+
+    <main class="app-shell">
+      <header class="hero glass-panel">
+        <p class="eyebrow">Podscast Producer Studio</p>
+        <h1>Interview prep that feels like having an Apple-level production team.</h1>
+        <p class="hero-copy">
+          Generate research, narrative direction, production flow, executive strategy, and ready-to-use
+          questions in one elegant workspace.
+        </p>
+        <div class="hero-chips">
+          <span>Research Team</span>
+          <span>Director</span>
+          <span>Producer</span>
+          <span>Executive Producer</span>
+        </div>
+      </header>
+
+      <section class="composer glass-panel">
+        <div class="section-head">
+          <h2>Episode Setup</h2>
+          <p>Fill in a few inputs. We’ll generate the full prep brief.</p>
+        </div>
+
+        <div class="grid">
+          <label>
+            Episode topic
+            <input id="topic" type="text" placeholder="e.g. The future of clean energy startups" />
+          </label>
+          <label>
+            Guest
+            <input id="guest" type="text" placeholder="e.g. Maya Brooks, CEO of HelioLoop" />
+          </label>
+          <label>
+            Target audience
+            <input
+              id="audience"
+              type="text"
+              placeholder="e.g. Founders, investors, and climate professionals"
+            />
+          </label>
+          <label>
+            Interview goal
+            <input
+              id="goal"
+              type="text"
+              placeholder="e.g. Learn practical scaling lessons from early-stage to growth"
+            />
+          </label>
+          <label>
+            Episode tone
+            <select id="tone">
+              <option>Insightful + Strategic</option>
+              <option>High-Energy + Bold</option>
+              <option>Practical + Tactical</option>
+              <option>Warm + Story-Driven</option>
+            </select>
+          </label>
+          <label>
+            Length (minutes)
+            <input id="length" type="number" min="15" max="180" value="60" />
+          </label>
+        </div>
+
+        <button id="generate" class="primary-btn">Generate Production Brief</button>
+      </section>
+
+      <section id="results" class="results hidden">
+        <article class="glass-panel output-card">
+          <h3>Research Team Dossier</h3>
+          <ul id="research"></ul>
+        </article>
+        <article class="glass-panel output-card">
+          <h3>Director’s Narrative Arc</h3>
+          <ul id="director"></ul>
+        </article>
+        <article class="glass-panel output-card">
+          <h3>Producer Run of Show</h3>
+          <ul id="producer"></ul>
+        </article>
+        <article class="glass-panel output-card">
+          <h3>Executive Producer Strategy</h3>
+          <ul id="executive"></ul>
+        </article>
+        <article class="glass-panel output-card span-2">
+          <h3>Interview Question Ideas</h3>
+          <ol id="questions"></ol>
+        </article>
+        <article class="glass-panel output-card span-2">
+          <h3>Topic Angles Worth Exploring</h3>
+          <ul id="angles"></ul>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
